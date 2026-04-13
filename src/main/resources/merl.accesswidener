@@ -1,0 +1,3 @@
+accessWidener v2 official
+accessible method net/minecraft/world/entity/monster/skeleton/AbstractSkeleton getStepSound ()Lnet/minecraft/sounds/SoundEvent;
+accessible method net/minecraft/world/entity/monster/skeleton/Skeleton getStepSound ()Lnet/minecraft/sounds/SoundEvent;

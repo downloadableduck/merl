@@ -1,0 +1,44 @@
+{
+  "i_dont_know": {
+    "subtitle": "sounds.askmerl.i_dont_know",
+    "sounds": [
+      "merl:i_dont_know"
+    ]
+  },
+  "cant_assist_with_topic": {
+    "subtitle": "sounds.askmerl.cant_assist_with_topic",
+    "sounds": [
+      "merl:cant_assist_with_topic"
+    ]
+  },
+  "english": {
+    "subtitle": "sounds.askmerl.english",
+    "sounds": [
+      "merl:english"
+    ]
+  },
+  "high_traffic": {
+    "subtitle": "sounds.askmerl.high_traffic",
+    "sounds": [
+      "merl:high_traffic"
+    ]
+  },
+  "question_related_to_minecraft": {
+    "subtitle": "sounds.askmerl.question_related_to_minecraft",
+    "sounds": [
+      "merl:question_related_to_minecraft"
+    ]
+  },
+  "question_related_to_minecraft2": {
+    "subtitle": "sounds.askmerl.question_related_to_minecraft2",
+    "sounds": [
+      "merl:question_related_to_minecraft2"
+    ]
+  },
+  "violated_content_policy": {
+    "subtitle": "sounds.askmerl.violated_content_policy",
+    "sounds": [
+      "merl:violated_content_policy"
+    ]
+  }
+}
